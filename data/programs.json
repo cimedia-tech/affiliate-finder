@@ -1,0 +1,2422 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+    "name": "Systeme.io Affiliate Program",
+    "company": "Systeme.io",
+    "url": "https://systeme.io/affiliate-program",
+    "website": "https://systeme.io",
+    "category": "SaaS",
+    "subcategory": "All-in-One Business Platform",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "60%",
+      "rateValue": 60,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$30",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 180,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 2.85,
+      "conversionRate": 4.2,
+      "averageOrderValue": 47,
+      "customerLTV": 564
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["lifetime-recurring", "high-commission", "funnel-builder", "email-marketing", "beginner-friendly"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "b2c3d4e5-f6a7-4b8c-9d0e-1f2a3b4c5d6e",
+    "name": "HubSpot Affiliate Program",
+    "company": "HubSpot",
+    "url": "https://www.hubspot.com/partners/affiliates",
+    "website": "https://www.hubspot.com",
+    "category": "SaaS",
+    "subcategory": "CRM & Marketing Automation",
+    "network": "Impact",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": 1000,
+      "recurringMonths": 12,
+      "minimumPayout": "$10",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 180,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 12.50,
+      "conversionRate": 2.8,
+      "averageOrderValue": 450,
+      "customerLTV": 5400
+    },
+    "qualitySignals": {
+      "brandReputation": 10,
+      "productQuality": 9,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["enterprise", "crm", "marketing-automation", "high-ticket", "recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "c3d4e5f6-a7b8-4c9d-0e1f-2a3b4c5d6e7f",
+    "name": "Shopify Plus Affiliate Program",
+    "company": "Shopify",
+    "url": "https://www.shopify.com/affiliates",
+    "website": "https://www.shopify.com",
+    "category": "SaaS",
+    "subcategory": "Enterprise E-commerce Platform",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "$2,000",
+      "rateValue": 2000,
+      "amount": 2000,
+      "recurringMonths": 0,
+      "minimumPayout": "$10",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 18.00,
+      "conversionRate": 1.5,
+      "averageOrderValue": 2000,
+      "customerLTV": 24000
+    },
+    "qualitySignals": {
+      "brandReputation": 10,
+      "productQuality": 10,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.6
+    },
+    "status": "discovered",
+    "tags": ["enterprise", "e-commerce", "high-ticket", "one-time-bounty"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "d4e5f6a7-b8c9-4d0e-1f2a-3b4c5d6e7f80",
+    "name": "Kajabi Partner Program",
+    "company": "Kajabi",
+    "url": "https://kajabi.com/partners",
+    "website": "https://kajabi.com",
+    "category": "SaaS",
+    "subcategory": "Online Course & Membership Platform",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 8.40,
+      "conversionRate": 3.1,
+      "averageOrderValue": 149,
+      "customerLTV": 1788
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 9,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["lifetime-recurring", "course-platform", "membership", "creator-economy"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8091",
+    "name": "ClickFunnels Affiliate Program",
+    "company": "ClickFunnels",
+    "url": "https://www.clickfunnels.com/affiliates",
+    "website": "https://www.clickfunnels.com",
+    "category": "SaaS",
+    "subcategory": "Sales Funnel Builder",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 45,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 6.70,
+      "conversionRate": 3.5,
+      "averageOrderValue": 127,
+      "customerLTV": 1524
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.1
+    },
+    "status": "discovered",
+    "tags": ["lifetime-recurring", "funnel-builder", "dream-car-contest", "high-converting"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "f6a7b8c9-d0e1-4f2a-3b4c-5d6e7f809112",
+    "name": "Monday.com Affiliate Program",
+    "company": "Monday.com",
+    "url": "https://monday.com/affiliates",
+    "website": "https://monday.com",
+    "category": "SaaS",
+    "subcategory": "Project Management & Work OS",
+    "network": "Impact",
+    "commission": {
+      "type": "tiered",
+      "rate": "100%",
+      "rateValue": 100,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.20,
+      "conversionRate": 5.0,
+      "averageOrderValue": 96,
+      "customerLTV": 1152
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["project-management", "team-collaboration", "work-os", "tiered-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "07a8b9c0-d1e2-4f3a-4b5c-6d7e8f901234",
+    "name": "Notion Affiliate Program",
+    "company": "Notion",
+    "url": "https://www.notion.so/affiliates",
+    "website": "https://www.notion.so",
+    "category": "SaaS",
+    "subcategory": "Workspace & Productivity",
+    "network": "PartnerStack",
+    "commission": {
+      "type": "recurring",
+      "rate": "50%",
+      "rateValue": 50,
+      "amount": null,
+      "recurringMonths": 12,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.10,
+      "conversionRate": 6.0,
+      "averageOrderValue": 48,
+      "customerLTV": 576
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.7
+    },
+    "status": "discovered",
+    "tags": ["productivity", "workspace", "team-collaboration", "freemium"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "18b9c0d1-e2f3-4a4b-5c6d-7e8f90123456",
+    "name": "Webflow Affiliate Program",
+    "company": "Webflow",
+    "url": "https://webflow.com/affiliates",
+    "website": "https://webflow.com",
+    "category": "SaaS",
+    "subcategory": "No-Code Website Builder",
+    "network": "PartnerStack",
+    "commission": {
+      "type": "recurring",
+      "rate": "50%",
+      "rateValue": 50,
+      "amount": null,
+      "recurringMonths": 12,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.60,
+      "conversionRate": 3.8,
+      "averageOrderValue": 78,
+      "customerLTV": 936
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["no-code", "web-design", "cms", "first-year-recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "29c0d1e2-f3a4-4b5c-6d7e-8f9012345678",
+    "name": "GetResponse Affiliate Program",
+    "company": "GetResponse",
+    "url": "https://www.getresponse.com/affiliate-programs",
+    "website": "https://www.getresponse.com",
+    "category": "SaaS",
+    "subcategory": "Email Marketing & Automation",
+    "network": "Direct",
+    "commission": {
+      "type": "hybrid",
+      "rate": "33%",
+      "rateValue": 33,
+      "amount": 100,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 120,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.80,
+      "conversionRate": 4.5,
+      "averageOrderValue": 65,
+      "customerLTV": 780
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["email-marketing", "marketing-automation", "dual-program", "hybrid-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "3ad1e2f3-a4b5-4c6d-7e8f-901234567890",
+    "name": "Salesforce Partner Program",
+    "company": "Salesforce",
+    "url": "https://www.salesforce.com/partners/",
+    "website": "https://www.salesforce.com",
+    "category": "SaaS",
+    "subcategory": "Enterprise CRM",
+    "network": "Impact",
+    "commission": {
+      "type": "tiered",
+      "rate": "10-15%",
+      "rateValue": 12.5,
+      "amount": null,
+      "recurringMonths": 12,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 22.00,
+      "conversionRate": 1.2,
+      "averageOrderValue": 1500,
+      "customerLTV": 36000
+    },
+    "qualitySignals": {
+      "brandReputation": 10,
+      "productQuality": 10,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["enterprise", "crm", "high-ticket", "tiered-commission", "b2b"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "4be2f3a4-b5c6-4d7e-8f90-12345678abcd",
+    "name": "Kinsta Affiliate Program",
+    "company": "Kinsta",
+    "url": "https://kinsta.com/affiliates/",
+    "website": "https://kinsta.com",
+    "category": "Hosting",
+    "subcategory": "Managed WordPress Hosting",
+    "network": "Direct",
+    "commission": {
+      "type": "hybrid",
+      "rate": "$500 + 10%",
+      "rateValue": 500,
+      "amount": 500,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 60,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 18.50,
+      "conversionRate": 2.5,
+      "averageOrderValue": 350,
+      "customerLTV": 4200
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 10,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.7
+    },
+    "status": "discovered",
+    "tags": ["managed-hosting", "wordpress", "premium", "hybrid-commission", "lifetime-recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "5cf3a4b5-c6d7-4e8f-9012-3456789abcde",
+    "name": "Liquid Web Affiliate Program",
+    "company": "Liquid Web",
+    "url": "https://www.liquidweb.com/affiliate-program/",
+    "website": "https://www.liquidweb.com",
+    "category": "Hosting",
+    "subcategory": "Managed VPS & Dedicated Hosting",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "150%",
+      "rateValue": 150,
+      "amount": 7000,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 25.00,
+      "conversionRate": 1.8,
+      "averageOrderValue": 500,
+      "customerLTV": 6000
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 9,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["managed-hosting", "vps", "dedicated-servers", "high-ticket", "high-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "6da4b5c6-d7e8-4f90-1234-56789abcdef0",
+    "name": "WP Engine Affiliate Program",
+    "company": "WP Engine",
+    "url": "https://wpengine.com/partners/",
+    "website": "https://wpengine.com",
+    "category": "Hosting",
+    "subcategory": "Managed WordPress Hosting",
+    "network": "ShareASale",
+    "commission": {
+      "type": "one-time",
+      "rate": "$200+",
+      "rateValue": 200,
+      "amount": 200,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 180,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 14.30,
+      "conversionRate": 3.0,
+      "averageOrderValue": 250,
+      "customerLTV": 3000
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["managed-hosting", "wordpress", "premium", "long-cookie"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "7eb5c6d7-e8f9-4012-3456-789abcdef012",
+    "name": "Cloudways Affiliate Program",
+    "company": "Cloudways (DigitalOcean)",
+    "url": "https://www.cloudways.com/en/affiliate.php",
+    "website": "https://www.cloudways.com",
+    "category": "Hosting",
+    "subcategory": "Managed Cloud Hosting",
+    "network": "Direct",
+    "commission": {
+      "type": "hybrid",
+      "rate": "$30-$125 + 7%",
+      "rateValue": 125,
+      "amount": 125,
+      "recurringMonths": null,
+      "minimumPayout": "$250",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 6.80,
+      "conversionRate": 4.0,
+      "averageOrderValue": 85,
+      "customerLTV": 1020
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["cloud-hosting", "managed", "hybrid-commission", "lifetime-recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "8fc6d7e8-f901-4234-5678-9abcdef01234",
+    "name": "SiteGround Affiliate Program",
+    "company": "SiteGround",
+    "url": "https://www.siteground.com/affiliates",
+    "website": "https://www.siteground.com",
+    "category": "Hosting",
+    "subcategory": "Shared & Cloud Hosting",
+    "network": "Direct",
+    "commission": {
+      "type": "tiered",
+      "rate": "$50-$125",
+      "rateValue": 125,
+      "amount": 125,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 60,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.20,
+      "conversionRate": 5.5,
+      "averageOrderValue": 72,
+      "customerLTV": 864
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["web-hosting", "wordpress", "tiered-commission", "high-volume"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "90d7e8f9-0123-4456-789a-bcdef0123456",
+    "name": "Hostinger Affiliate Program",
+    "company": "Hostinger",
+    "url": "https://www.hostinger.com/affiliates",
+    "website": "https://www.hostinger.com",
+    "category": "Hosting",
+    "subcategory": "Budget Web Hosting",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "60%",
+      "rateValue": 60,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.50,
+      "conversionRate": 7.0,
+      "averageOrderValue": 48,
+      "customerLTV": 288
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["budget-hosting", "high-volume", "beginner-friendly", "high-conversion"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "a1e8f901-2345-4678-9abc-def012345678",
+    "name": "A2 Hosting Affiliate Program",
+    "company": "A2 Hosting",
+    "url": "https://www.a2hosting.com/affiliates/",
+    "website": "https://www.a2hosting.com",
+    "category": "Hosting",
+    "subcategory": "High-Speed Web Hosting",
+    "network": "Direct",
+    "commission": {
+      "type": "tiered",
+      "rate": "$55-$125",
+      "rateValue": 125,
+      "amount": 125,
+      "recurringMonths": 0,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.90,
+      "conversionRate": 4.2,
+      "averageOrderValue": 65,
+      "customerLTV": 780
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.1
+    },
+    "status": "discovered",
+    "tags": ["web-hosting", "speed-optimized", "tiered-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "b2f90123-4567-4890-abcd-ef0123456789",
+    "name": "Wise Affiliate Program",
+    "company": "Wise (formerly TransferWise)",
+    "url": "https://wise.com/invite/affiliate",
+    "website": "https://wise.com",
+    "category": "Finance",
+    "subcategory": "International Money Transfer",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "£50",
+      "rateValue": 65,
+      "amount": 65,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.80,
+      "conversionRate": 8.0,
+      "averageOrderValue": 65,
+      "customerLTV": 390
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.6
+    },
+    "status": "discovered",
+    "tags": ["fintech", "money-transfer", "international", "high-conversion"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "c3012345-6789-4abc-def0-123456789abc",
+    "name": "Brex Affiliate Program",
+    "company": "Brex",
+    "url": "https://www.brex.com/partners",
+    "website": "https://www.brex.com",
+    "category": "Finance",
+    "subcategory": "Business Credit Card & Financial Services",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "$150-$300",
+      "rateValue": 300,
+      "amount": 300,
+      "recurringMonths": 0,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 8.50,
+      "conversionRate": 2.0,
+      "averageOrderValue": 300,
+      "customerLTV": 3600
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["fintech", "business-credit", "startup", "high-cpa", "b2b"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "d4123456-789a-4bcd-ef01-23456789abcd",
+    "name": "FreshBooks Affiliate Program",
+    "company": "FreshBooks",
+    "url": "https://www.freshbooks.com/affiliate-program",
+    "website": "https://www.freshbooks.com",
+    "category": "Finance",
+    "subcategory": "Accounting & Invoicing Software",
+    "network": "ShareASale",
+    "commission": {
+      "type": "hybrid",
+      "rate": "$10 trial / $200 paid",
+      "rateValue": 200,
+      "amount": 200,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 120,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 7.20,
+      "conversionRate": 5.0,
+      "averageOrderValue": 180,
+      "customerLTV": 1080
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["accounting", "invoicing", "small-business", "freelancer"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "e5234567-89ab-4cde-f012-3456789abcde",
+    "name": "QuickBooks Affiliate Program",
+    "company": "Intuit QuickBooks",
+    "url": "https://quickbooks.intuit.com/partners/affiliates/",
+    "website": "https://quickbooks.intuit.com",
+    "category": "Finance",
+    "subcategory": "Accounting Software",
+    "network": "CJ Affiliate",
+    "commission": {
+      "type": "one-time",
+      "rate": "10%",
+      "rateValue": 10,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 45,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.10,
+      "conversionRate": 4.5,
+      "averageOrderValue": 150,
+      "customerLTV": 1800
+    },
+    "qualitySignals": {
+      "brandReputation": 10,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["accounting", "enterprise-brand", "tax", "small-business"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "f6345678-9abc-4def-0123-456789abcdef",
+    "name": "Empower Affiliate Program",
+    "company": "Empower (formerly Personal Capital)",
+    "url": "https://www.empower.com/affiliate",
+    "website": "https://www.empower.com",
+    "category": "Finance",
+    "subcategory": "Personal Finance & Wealth Management",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "$100",
+      "rateValue": 100,
+      "amount": 100,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 6.00,
+      "conversionRate": 3.5,
+      "averageOrderValue": 100,
+      "customerLTV": 600
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.1
+    },
+    "status": "discovered",
+    "tags": ["personal-finance", "wealth-management", "investment", "free-tools"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "07456789-abcd-4ef0-1234-56789abcdef0",
+    "name": "Credit Suite Affiliate Program",
+    "company": "Credit Suite",
+    "url": "https://www.creditsuite.com/affiliates/",
+    "website": "https://www.creditsuite.com",
+    "category": "Finance",
+    "subcategory": "Business Credit Building",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "Up to $900+",
+      "rateValue": 900,
+      "amount": 900,
+      "recurringMonths": 0,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 9.20,
+      "conversionRate": 1.5,
+      "averageOrderValue": 597,
+      "customerLTV": 2388
+    },
+    "qualitySignals": {
+      "brandReputation": 6,
+      "productQuality": 7,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 3.8
+    },
+    "status": "discovered",
+    "tags": ["business-credit", "high-ticket", "info-product", "high-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "18567890-bcde-4f01-2345-6789abcdef01",
+    "name": "NerdWallet Affiliate Program",
+    "company": "NerdWallet",
+    "url": "https://www.nerdwallet.com/l/affiliate",
+    "website": "https://www.nerdwallet.com",
+    "category": "Finance",
+    "subcategory": "Personal Finance Comparison",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "Varies by product",
+      "rateValue": 50,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.50,
+      "conversionRate": 6.0,
+      "averageOrderValue": 45,
+      "customerLTV": 270
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 8,
+      "affiliateSupport": 6,
+      "creativeAssets": false,
+      "dedicatedManager": false,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["personal-finance", "comparison", "credit-cards", "insurance", "cpa-model"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "29678901-cdef-4012-3456-789abcdef012",
+    "name": "Coursera Affiliate Program",
+    "company": "Coursera",
+    "url": "https://about.coursera.org/affiliates",
+    "website": "https://www.coursera.org",
+    "category": "Education",
+    "subcategory": "Online Learning Platform",
+    "network": "Rakuten",
+    "commission": {
+      "type": "tiered",
+      "rate": "15-45%",
+      "rateValue": 45,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 2.80,
+      "conversionRate": 5.5,
+      "averageOrderValue": 49,
+      "customerLTV": 294
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.6
+    },
+    "status": "discovered",
+    "tags": ["online-education", "university-courses", "certificates", "professional-development"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "3a789012-def0-4123-4567-89abcdef0123",
+    "name": "MasterClass Affiliate Program",
+    "company": "MasterClass",
+    "url": "https://www.masterclass.com/affiliates",
+    "website": "https://www.masterclass.com",
+    "category": "Education",
+    "subcategory": "Celebrity-Led Online Courses",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "25%",
+      "rateValue": 25,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.10,
+      "conversionRate": 4.8,
+      "averageOrderValue": 120,
+      "customerLTV": 240
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["premium-education", "celebrity-instructors", "video-courses", "gift-friendly"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "4b890123-ef01-4234-5678-9abcdef01234",
+    "name": "Teachable Affiliate Program",
+    "company": "Teachable",
+    "url": "https://teachable.com/affiliates",
+    "website": "https://teachable.com",
+    "category": "Education",
+    "subcategory": "Online Course Platform",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.50,
+      "conversionRate": 3.8,
+      "averageOrderValue": 99,
+      "customerLTV": 1188
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["course-platform", "creator-economy", "recurring", "lifetime"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "5c901234-f012-4345-6789-abcdef012345",
+    "name": "Thinkific Affiliate Program",
+    "company": "Thinkific",
+    "url": "https://www.thinkific.com/partners/affiliates/",
+    "website": "https://www.thinkific.com",
+    "category": "Education",
+    "subcategory": "Online Course Platform",
+    "network": "PartnerStack",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.90,
+      "conversionRate": 3.5,
+      "averageOrderValue": 99,
+      "customerLTV": 1188
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["course-platform", "creator-economy", "recurring", "lifetime"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "6da12345-0123-4456-789a-bcdef0123456",
+    "name": "Skillshare Affiliate Program",
+    "company": "Skillshare",
+    "url": "https://www.skillshare.com/affiliates",
+    "website": "https://www.skillshare.com",
+    "category": "Education",
+    "subcategory": "Creative & Skills Marketplace",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "$7",
+      "rateValue": 7,
+      "amount": 7,
+      "recurringMonths": 0,
+      "minimumPayout": "$10",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 1.20,
+      "conversionRate": 12.0,
+      "averageOrderValue": 14,
+      "customerLTV": 168
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.0
+    },
+    "status": "discovered",
+    "tags": ["creative-skills", "free-trial", "high-volume", "low-ticket"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "7eb23456-1234-4567-89ab-cdef01234567",
+    "name": "Udemy Affiliate Program",
+    "company": "Udemy",
+    "url": "https://www.udemy.com/affiliate/",
+    "website": "https://www.udemy.com",
+    "category": "Education",
+    "subcategory": "Online Course Marketplace",
+    "network": "Rakuten",
+    "commission": {
+      "type": "one-time",
+      "rate": "10-15%",
+      "rateValue": 15,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 7,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 0.80,
+      "conversionRate": 8.0,
+      "averageOrderValue": 15,
+      "customerLTV": 90
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 7,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["online-education", "marketplace", "high-volume", "frequent-sales"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "8fc34567-2345-4678-9abc-def012345678",
+    "name": "BigCommerce Affiliate Program",
+    "company": "BigCommerce",
+    "url": "https://www.bigcommerce.com/partners/affiliates/",
+    "website": "https://www.bigcommerce.com",
+    "category": "E-commerce",
+    "subcategory": "E-commerce Platform",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "200%",
+      "rateValue": 200,
+      "amount": 1500,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 10.50,
+      "conversionRate": 2.2,
+      "averageOrderValue": 300,
+      "customerLTV": 3600
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["e-commerce-platform", "enterprise", "high-commission", "200-percent"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "90d45678-3456-4789-abcd-ef0123456789",
+    "name": "Squarespace Affiliate Program",
+    "company": "Squarespace",
+    "url": "https://www.squarespace.com/affiliates",
+    "website": "https://www.squarespace.com",
+    "category": "E-commerce",
+    "subcategory": "Website Builder & E-commerce",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "$100-$200",
+      "rateValue": 200,
+      "amount": 200,
+      "recurringMonths": 0,
+      "minimumPayout": "$100",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 45,
+      "unit": "days",
+      "type": "first-click"
+    },
+    "metrics": {
+      "epc": 6.30,
+      "conversionRate": 4.0,
+      "averageOrderValue": 168,
+      "customerLTV": 672
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["website-builder", "e-commerce", "design-forward", "all-in-one"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "a1e56789-4567-4890-bcde-f01234567890",
+    "name": "Wix Affiliate Program",
+    "company": "Wix",
+    "url": "https://www.wix.com/about/affiliates",
+    "website": "https://www.wix.com",
+    "category": "E-commerce",
+    "subcategory": "Website Builder",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "$100",
+      "rateValue": 100,
+      "amount": 100,
+      "recurringMonths": 0,
+      "minimumPayout": "$300",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.80,
+      "conversionRate": 5.5,
+      "averageOrderValue": 100,
+      "customerLTV": 600
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["website-builder", "beginner-friendly", "high-volume"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "b2f67890-5678-4901-cdef-012345678901",
+    "name": "Volusion Affiliate Program",
+    "company": "Volusion",
+    "url": "https://www.volusion.com/affiliate-program",
+    "website": "https://www.volusion.com",
+    "category": "E-commerce",
+    "subcategory": "E-commerce Platform",
+    "network": "ShareASale",
+    "commission": {
+      "type": "one-time",
+      "rate": "200%",
+      "rateValue": 200,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 45,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.40,
+      "conversionRate": 2.8,
+      "averageOrderValue": 75,
+      "customerLTV": 900
+    },
+    "qualitySignals": {
+      "brandReputation": 6,
+      "productQuality": 6,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 3.6
+    },
+    "status": "discovered",
+    "tags": ["e-commerce-platform", "small-business", "200-percent-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "c3078901-6789-4012-def0-123456789012",
+    "name": "Shift4Shop Affiliate Program",
+    "company": "Shift4Shop (formerly 3dcart)",
+    "url": "https://www.shift4shop.com/affiliate-program.html",
+    "website": "https://www.shift4shop.com",
+    "category": "E-commerce",
+    "subcategory": "E-commerce Platform",
+    "network": "ShareASale",
+    "commission": {
+      "type": "recurring",
+      "rate": "$5-$25/mo",
+      "rateValue": 25,
+      "amount": 25,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 120,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 2.10,
+      "conversionRate": 3.0,
+      "averageOrderValue": 30,
+      "customerLTV": 360
+    },
+    "qualitySignals": {
+      "brandReputation": 6,
+      "productQuality": 6,
+      "affiliateSupport": 5,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 3.5
+    },
+    "status": "discovered",
+    "tags": ["e-commerce-platform", "free-plan", "recurring-commission"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "d4189012-7890-4123-ef01-234567890123",
+    "name": "Kit (ConvertKit) Affiliate Program",
+    "company": "Kit (formerly ConvertKit)",
+    "url": "https://kit.com/affiliates",
+    "website": "https://kit.com",
+    "category": "Marketing",
+    "subcategory": "Email Marketing for Creators",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "50%",
+      "rateValue": 50,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$80",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.40,
+      "conversionRate": 4.0,
+      "averageOrderValue": 79,
+      "customerLTV": 948
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["email-marketing", "creator-economy", "lifetime-recurring", "50-percent"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "e5290123-8901-4234-f012-345678901234",
+    "name": "ActiveCampaign Affiliate Program",
+    "company": "ActiveCampaign",
+    "url": "https://www.activecampaign.com/partner/affiliate",
+    "website": "https://www.activecampaign.com",
+    "category": "Marketing",
+    "subcategory": "Email Marketing & CRM Automation",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "20-30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 90,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.90,
+      "conversionRate": 3.5,
+      "averageOrderValue": 115,
+      "customerLTV": 1380
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 9,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["email-marketing", "automation", "crm", "recurring", "tiered"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "f6301234-9012-4345-0123-456789012345",
+    "name": "Ahrefs Affiliate Program",
+    "company": "Ahrefs",
+    "url": "https://ahrefs.com/affiliates",
+    "website": "https://ahrefs.com",
+    "category": "Marketing",
+    "subcategory": "SEO Toolsuite",
+    "network": "PartnerStack",
+    "commission": {
+      "type": "recurring",
+      "rate": "20%",
+      "rateValue": 20,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 60,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 8.90,
+      "conversionRate": 2.5,
+      "averageOrderValue": 199,
+      "customerLTV": 2388
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 10,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.7
+    },
+    "status": "discovered",
+    "tags": ["seo", "backlinks", "keyword-research", "recurring", "premium-tool"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "07412345-0123-4456-1234-567890123456",
+    "name": "Semrush Affiliate Program",
+    "company": "Semrush",
+    "url": "https://www.semrush.com/affiliate-program/",
+    "website": "https://www.semrush.com",
+    "category": "Marketing",
+    "subcategory": "SEO & Digital Marketing Platform",
+    "network": "Impact",
+    "commission": {
+      "type": "hybrid",
+      "rate": "$200/sale + $10/trial",
+      "rateValue": 200,
+      "amount": 200,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 120,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 12.80,
+      "conversionRate": 3.0,
+      "averageOrderValue": 200,
+      "customerLTV": 2400
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 10,
+      "affiliateSupport": 9,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.6
+    },
+    "status": "discovered",
+    "tags": ["seo", "ppc", "content-marketing", "competitive-analysis", "high-paying"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "18523456-1234-4567-2345-678901234567",
+    "name": "Surfer SEO Affiliate Program",
+    "company": "Surfer SEO",
+    "url": "https://surferseo.com/affiliate-program/",
+    "website": "https://surferseo.com",
+    "category": "Marketing",
+    "subcategory": "AI Content Optimization",
+    "network": "PartnerStack",
+    "commission": {
+      "type": "recurring",
+      "rate": "25%",
+      "rateValue": 25,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 60,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.20,
+      "conversionRate": 4.0,
+      "averageOrderValue": 89,
+      "customerLTV": 1068
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["seo", "content-optimization", "ai-writing", "recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "29634567-2345-4678-3456-789012345678",
+    "name": "Jasper AI Affiliate Program",
+    "company": "Jasper AI",
+    "url": "https://www.jasper.ai/partners/affiliates",
+    "website": "https://www.jasper.ai",
+    "category": "Marketing",
+    "subcategory": "AI Content Writing",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": 12,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.80,
+      "conversionRate": 3.5,
+      "averageOrderValue": 82,
+      "customerLTV": 984
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["ai-writing", "content-generation", "marketing", "recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "3a745678-3456-4789-4567-890123456789",
+    "name": "Mailchimp Partner Program",
+    "company": "Mailchimp (Intuit)",
+    "url": "https://mailchimp.com/partner-program/",
+    "website": "https://mailchimp.com",
+    "category": "Marketing",
+    "subcategory": "Email Marketing & Automation",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "Varies",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 2.60,
+      "conversionRate": 5.0,
+      "averageOrderValue": 35,
+      "customerLTV": 420
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 8,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["email-marketing", "automation", "enterprise-brand", "freemium"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "4b856789-4567-4890-5678-901234567890",
+    "name": "AWeber Affiliate Program",
+    "company": "AWeber",
+    "url": "https://www.aweber.com/affiliates.htm",
+    "website": "https://www.aweber.com",
+    "category": "Marketing",
+    "subcategory": "Email Marketing",
+    "network": "CJ Affiliate",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 365,
+      "unit": "days",
+      "type": "first-click"
+    },
+    "metrics": {
+      "epc": 3.10,
+      "conversionRate": 4.5,
+      "averageOrderValue": 49,
+      "customerLTV": 588
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.1
+    },
+    "status": "discovered",
+    "tags": ["email-marketing", "lifetime-recurring", "long-cookie", "365-day-cookie"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "5c967890-5678-4901-6789-012345678901",
+    "name": "Mangools Affiliate Program",
+    "company": "Mangools",
+    "url": "https://mangools.com/affiliates",
+    "website": "https://mangools.com",
+    "category": "Marketing",
+    "subcategory": "SEO Tools",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$150",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.60,
+      "conversionRate": 4.8,
+      "averageOrderValue": 49,
+      "customerLTV": 588
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["seo", "keyword-research", "serp-analysis", "beginner-friendly", "recurring"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "6da78901-6789-4012-7890-123456789012",
+    "name": "Villiers Jets Affiliate Program",
+    "company": "Villiers Jets",
+    "url": "https://www.villiersjets.com/affiliates",
+    "website": "https://www.villiersjets.com",
+    "category": "Travel & Luxury",
+    "subcategory": "Private Jet Charter",
+    "network": "Direct",
+    "commission": {
+      "type": "recurring",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": null,
+      "minimumPayout": "$500",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 365,
+      "unit": "days",
+      "type": "first-click"
+    },
+    "metrics": {
+      "epc": 45.00,
+      "conversionRate": 0.3,
+      "averageOrderValue": 15000,
+      "customerLTV": 120000
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.0
+    },
+    "status": "discovered",
+    "tags": ["luxury", "private-jets", "high-ticket", "profit-share", "ultra-premium"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "7eb89012-7890-4123-8901-234567890123",
+    "name": "Jomashop Affiliate Program",
+    "company": "Jomashop",
+    "url": "https://www.jomashop.com/affiliate-program",
+    "website": "https://www.jomashop.com",
+    "category": "Travel & Luxury",
+    "subcategory": "Luxury Watches & Accessories",
+    "network": "CJ Affiliate",
+    "commission": {
+      "type": "one-time",
+      "rate": "5%",
+      "rateValue": 5,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 3,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 8.50,
+      "conversionRate": 2.0,
+      "averageOrderValue": 850,
+      "customerLTV": 2550
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 9,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["luxury-watches", "high-aov", "fashion", "designer-goods"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "8fc90123-8901-4234-9012-345678901234",
+    "name": "Farfetch Affiliate Program",
+    "company": "Farfetch",
+    "url": "https://www.farfetch.com/affiliates",
+    "website": "https://www.farfetch.com",
+    "category": "Travel & Luxury",
+    "subcategory": "Luxury Fashion Marketplace",
+    "network": "Awin",
+    "commission": {
+      "type": "tiered",
+      "rate": "Up to 13%",
+      "rateValue": 13,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 6.40,
+      "conversionRate": 1.5,
+      "averageOrderValue": 550,
+      "customerLTV": 2200
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.1
+    },
+    "status": "discovered",
+    "tags": ["luxury-fashion", "designer", "high-aov", "global-marketplace"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "90d01234-9012-4345-0123-456789012345",
+    "name": "Vestiaire Collective Affiliate Program",
+    "company": "Vestiaire Collective",
+    "url": "https://www.vestiairecollective.com/affiliate-program/",
+    "website": "https://www.vestiairecollective.com",
+    "category": "Travel & Luxury",
+    "subcategory": "Luxury Resale Marketplace",
+    "network": "Awin",
+    "commission": {
+      "type": "one-time",
+      "rate": "Up to 10%",
+      "rateValue": 10,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.80,
+      "conversionRate": 1.8,
+      "averageOrderValue": 380,
+      "customerLTV": 1140
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 3.9
+    },
+    "status": "discovered",
+    "tags": ["luxury-resale", "sustainable-fashion", "pre-owned", "designer"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "a1e12345-0123-4456-1234-567890123456",
+    "name": "TripAdvisor Affiliate Program",
+    "company": "TripAdvisor",
+    "url": "https://www.tripadvisor.com/affiliates",
+    "website": "https://www.tripadvisor.com",
+    "category": "Travel & Luxury",
+    "subcategory": "Travel Reviews & Bookings",
+    "network": "CJ Affiliate",
+    "commission": {
+      "type": "one-time",
+      "rate": "50% of CPC",
+      "rateValue": 50,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$25",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 14,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 0.85,
+      "conversionRate": 12.0,
+      "averageOrderValue": 5,
+      "customerLTV": 30
+    },
+    "qualitySignals": {
+      "brandReputation": 10,
+      "productQuality": 8,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["travel", "reviews", "cpc-model", "high-traffic", "brand-recognition"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "b2f23456-1234-4567-2345-678901234567",
+    "name": "Viator Affiliate Program",
+    "company": "Viator (TripAdvisor)",
+    "url": "https://www.viator.com/affiliates",
+    "website": "https://www.viator.com",
+    "category": "Travel & Luxury",
+    "subcategory": "Tours & Activities",
+    "network": "CJ Affiliate",
+    "commission": {
+      "type": "one-time",
+      "rate": "8%",
+      "rateValue": 8,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.20,
+      "conversionRate": 5.0,
+      "averageOrderValue": 85,
+      "customerLTV": 255
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["travel", "tours", "experiences", "activities", "global"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "c3034567-2345-4678-3456-789012345678",
+    "name": "AG1 (Athletic Greens) Affiliate Program",
+    "company": "Athletic Greens",
+    "url": "https://drinkag1.com/affiliate",
+    "website": "https://drinkag1.com",
+    "category": "Health & Wellness",
+    "subcategory": "Nutritional Supplements",
+    "network": "Impact",
+    "commission": {
+      "type": "one-time",
+      "rate": "$20-$40",
+      "rateValue": 40,
+      "amount": 40,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 4.80,
+      "conversionRate": 3.5,
+      "averageOrderValue": 99,
+      "customerLTV": 1188
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.5
+    },
+    "status": "discovered",
+    "tags": ["supplements", "greens-powder", "health", "subscription", "influencer-favorite"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "d4145678-3456-4789-4567-890123456789",
+    "name": "Onnit Affiliate Program",
+    "company": "Onnit",
+    "url": "https://www.onnit.com/affiliates/",
+    "website": "https://www.onnit.com",
+    "category": "Health & Wellness",
+    "subcategory": "Supplements & Fitness Equipment",
+    "network": "ShareASale",
+    "commission": {
+      "type": "one-time",
+      "rate": "15%",
+      "rateValue": 15,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 45,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 3.90,
+      "conversionRate": 3.0,
+      "averageOrderValue": 85,
+      "customerLTV": 510
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.3
+    },
+    "status": "discovered",
+    "tags": ["supplements", "fitness", "nootropics", "alpha-brain"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "e5256789-4567-4890-5678-901234567890",
+    "name": "Peloton Affiliate Program",
+    "company": "Peloton",
+    "url": "https://www.onepeloton.com/affiliates",
+    "website": "https://www.onepeloton.com",
+    "category": "Health & Wellness",
+    "subcategory": "Connected Fitness",
+    "network": "CJ Affiliate",
+    "commission": {
+      "type": "one-time",
+      "rate": "$100+",
+      "rateValue": 100,
+      "amount": 100,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.50,
+      "conversionRate": 1.5,
+      "averageOrderValue": 1495,
+      "customerLTV": 3588
+    },
+    "qualitySignals": {
+      "brandReputation": 9,
+      "productQuality": 9,
+      "affiliateSupport": 7,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.4
+    },
+    "status": "discovered",
+    "tags": ["fitness", "connected-fitness", "high-aov", "subscription", "premium-brand"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "f6367890-5678-4901-6789-012345678901",
+    "name": "WHOOP Affiliate Program",
+    "company": "WHOOP",
+    "url": "https://www.whoop.com/affiliates/",
+    "website": "https://www.whoop.com",
+    "category": "Health & Wellness",
+    "subcategory": "Fitness Wearables",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "$30",
+      "rateValue": 30,
+      "amount": 30,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 30,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 2.40,
+      "conversionRate": 3.0,
+      "averageOrderValue": 30,
+      "customerLTV": 540
+    },
+    "qualitySignals": {
+      "brandReputation": 8,
+      "productQuality": 8,
+      "affiliateSupport": 6,
+      "creativeAssets": true,
+      "dedicatedManager": false,
+      "publicReviews": 4.2
+    },
+    "status": "discovered",
+    "tags": ["wearable", "fitness-tracker", "health-monitoring", "subscription"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  },
+  {
+    "id": "07478901-6789-4012-7890-123456789012",
+    "name": "Organifi Affiliate Program",
+    "company": "Organifi",
+    "url": "https://www.organifi.com/affiliates",
+    "website": "https://www.organifi.com",
+    "category": "Health & Wellness",
+    "subcategory": "Organic Supplements",
+    "network": "Direct",
+    "commission": {
+      "type": "one-time",
+      "rate": "30%",
+      "rateValue": 30,
+      "amount": null,
+      "recurringMonths": 0,
+      "minimumPayout": "$50",
+      "paymentFrequency": "monthly"
+    },
+    "cookie": {
+      "duration": 60,
+      "unit": "days",
+      "type": "last-click"
+    },
+    "metrics": {
+      "epc": 5.20,
+      "conversionRate": 4.0,
+      "averageOrderValue": 70,
+      "customerLTV": 420
+    },
+    "qualitySignals": {
+      "brandReputation": 7,
+      "productQuality": 7,
+      "affiliateSupport": 8,
+      "creativeAssets": true,
+      "dedicatedManager": true,
+      "publicReviews": 4.1
+    },
+    "status": "discovered",
+    "tags": ["supplements", "organic", "greens", "superfood", "health"],
+    "notes": "",
+    "dateAdded": "2026-06-08",
+    "lastUpdated": "2026-06-08",
+    "source": "curated"
+  }
+]

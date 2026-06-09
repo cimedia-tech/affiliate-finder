@@ -1,0 +1,5 @@
+node_modules/
+.vercel/
+*.log
+data/*.backup-*.json
+data/programs.json.tmp
