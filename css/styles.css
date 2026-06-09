@@ -1312,3 +1312,279 @@ a:hover { color: var(--gold); }
   box-shadow: var(--shadow-glow-emerald), var(--shadow-lg);
   border-color: rgba(16, 185, 129, 0.15);
 }
+
+/* ============================================================
+   POLISH & ENHANCEMENTS
+   Extra visual refinements, micro-interactions, & a11y
+   ============================================================ */
+
+/* ----- 1. Mobile Hamburger Menu ----- */
+.mobile-menu-btn {
+  display: none;
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 210;
+  width: 42px;
+  height: 42px;
+  border-radius: var(--radius-md);
+  background: var(--bg-raised);
+  border: 1px solid var(--border-dim);
+  color: var(--text-primary);
+  font-size: 1.25rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  transition: all var(--duration-fast) var(--ease-out);
+  box-shadow: var(--shadow-md);
+}
+
+.mobile-menu-btn:hover {
+  background: var(--gold-dim);
+  color: var(--gold);
+  border-color: rgba(240, 180, 41, 0.2);
+}
+
+.mobile-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 190;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  opacity: 0;
+  transition: opacity var(--duration-mid) var(--ease-out);
+}
+
+.mobile-overlay.active {
+  display: block;
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .mobile-menu-btn { display: flex; }
+  .view { padding-top: 68px; }
+}
+
+/* ----- 2. Glassmorphism — Radial Glow Behind Stat Cards ----- */
+.stats-grid {
+  position: relative;
+}
+
+.stats-grid::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 70%;
+  height: 180%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(
+    ellipse at center,
+    rgba(240, 180, 41, 0.06) 0%,
+    rgba(16, 185, 129, 0.03) 40%,
+    transparent 70%
+  );
+  pointer-events: none;
+  z-index: 0;
+  filter: blur(40px);
+}
+
+.stat-card {
+  position: relative;
+  z-index: 1;
+}
+
+.stat-card--highlight {
+  border-image: linear-gradient(
+    135deg,
+    rgba(240, 180, 41, 0.5),
+    rgba(251, 191, 36, 0.2) 40%,
+    rgba(240, 180, 41, 0.5)
+  ) 1;
+  border-width: 1px;
+  border-style: solid;
+  box-shadow: 0 0 24px rgba(240, 180, 41, 0.08);
+}
+
+/* Fallback for browsers that don't support border-image well with radius */
+@supports (background-clip: padding-box) {
+  .stat-card--highlight {
+    border: 1px solid transparent;
+    background:
+      linear-gradient(var(--bg-raised), var(--bg-raised)) padding-box,
+      linear-gradient(135deg, rgba(240,180,41,0.55), rgba(251,191,36,0.15) 40%, rgba(240,180,41,0.55)) border-box;
+  }
+}
+
+/* ----- 3. Table Row Hover — Left Gold Bar ----- */
+.data-table tbody tr {
+  border-left: 3px solid transparent;
+}
+
+.data-table tbody tr:hover {
+  border-left: 3px solid var(--gold);
+}
+
+/* ----- 4. Score Badge Pulse — Elite ----- */
+@keyframes scorePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(240, 180, 41, 0.3); }
+  50%      { box-shadow: 0 0 12px 4px rgba(240, 180, 41, 0.15); }
+}
+
+.program-card__score--elite {
+  animation: scorePulse 2.8s ease-in-out infinite;
+}
+
+/* ----- 5. Focus-Visible Accessibility Outlines ----- */
+.btn:focus-visible,
+.nav-item:focus-visible,
+.view-toggle__btn:focus-visible,
+.modal__close:focus-visible,
+.filter-select:focus-visible,
+.search-box__input:focus-visible,
+.discovery-input:focus-visible,
+.form-input:focus-visible,
+.modal__notes:focus-visible,
+.modal__status-select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 4px var(--gold-dim);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+/* ----- 6. Stat Card Counter Animation ----- */
+.stat-animate .stat-card__value {
+  transition:
+    color var(--duration-mid) var(--ease-out),
+    transform var(--duration-mid) var(--ease-spring);
+  display: inline-block;
+}
+
+.stat-animate .stat-card__value.counting {
+  transform: scale(1.08);
+  color: var(--gold);
+}
+
+/* ----- 7. Gradient Text — View Titles ----- */
+.view-header__title {
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f5f0e0 50%,
+    rgba(240, 180, 41, 0.55) 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ----- 8. Custom Scrollbar — Modal ----- */
+.modal::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal::-webkit-scrollbar-track {
+  background: var(--bg-base);
+  border-radius: 0 var(--radius-xl) var(--radius-xl) 0;
+}
+
+.modal::-webkit-scrollbar-thumb {
+  background: var(--border-mid);
+  border-radius: var(--radius-full);
+  border: 2px solid var(--bg-base);
+}
+
+.modal::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
+}
+
+/* Firefox */
+.modal {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-mid) var(--bg-base);
+}
+
+/* ----- 9. Tier Legend Dot Glow ----- */
+.tier-legend__dot {
+  box-shadow: 0 0 6px 1px currentColor;
+  transition: box-shadow var(--duration-fast);
+}
+
+.tier-legend__item:hover .tier-legend__dot {
+  box-shadow: 0 0 10px 3px currentColor;
+}
+
+/* ----- 10. Program Card Elite Ribbon ----- */
+.program-card--elite {
+  position: relative;
+  overflow: hidden;
+}
+
+.program-card--elite::after {
+  content: 'ELITE';
+  position: absolute;
+  top: 14px;
+  right: -30px;
+  width: 110px;
+  text-align: center;
+  padding: 3px 0;
+  background: linear-gradient(135deg, #f0b429, #d9a21e);
+  color: var(--text-inverse);
+  font-size: 0.58rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  transform: rotate(45deg);
+  box-shadow: 0 2px 8px rgba(240, 180, 41, 0.3);
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ----- 11. Chart Card Hover — Lift + Border Glow ----- */
+.chart-card {
+  transition: all var(--duration-mid) var(--ease-out);
+}
+
+.chart-card:hover {
+  transform: translateY(-3px);
+  border-color: rgba(240, 180, 41, 0.18);
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.35),
+    0 0 16px rgba(240, 180, 41, 0.06);
+}
+
+/* ----- 12. Discovery Input — Animated Border Glow ----- */
+@keyframes discoveryGlow {
+  0%, 100% { box-shadow: 0 0 0 3px var(--gold-dim), 0 0 12px rgba(240, 180, 41, 0.0); }
+  50%      { box-shadow: 0 0 0 3px var(--gold-dim), 0 0 18px rgba(240, 180, 41, 0.12); }
+}
+
+.discovery-input:focus {
+  border-color: var(--gold);
+  animation: discoveryGlow 2.4s ease-in-out infinite;
+}
+
+/* ----- 13. Smooth View Transitions ----- */
+.view {
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity var(--duration-mid) var(--ease-out),
+    transform var(--duration-mid) var(--ease-out);
+  pointer-events: none;
+}
+
+.view.active {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}

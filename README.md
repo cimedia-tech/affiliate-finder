@@ -43,9 +43,13 @@ npm start
 | GET | `/api/stats` | Dashboard statistics |
 | GET | `/api/export` | Export as JSON or CSV |
 
-## Deploy to Vercel
+## Live Demo
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/yourusername/affiliate-finder)
+**[affiliate-finder-umber.vercel.app](https://affiliate-finder-umber.vercel.app)**
+
+## Deploy Your Own
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/cimedia-tech/affiliate-finder)
 
 The project includes `vercel.json` and a serverless API wrapper. Static files are served via Vercel's CDN, API routes run as serverless functions.
 

@@ -23,7 +23,12 @@ const UI = (() => {
       .slice(0, 6);
 
     const recCount = programs.filter(p => p.commission?.type === 'recurring' || p.commission?.type === 'hybrid').length;
-    const avgComm = programs.length ? Math.round(programs.reduce((s, p) => s + (p.commission?.rateValue || 0), 0) / programs.length) : 0;
+    // Only average percentage-based commissions (not flat dollar amounts)
+    const pctPrograms = programs.filter(p => p.commission?.rateValue && p.commission.rateValue <= 100);
+    const avgPctComm = pctPrograms.length ? Math.round(pctPrograms.reduce((s, p) => s + p.commission.rateValue, 0) / pctPrograms.length) : 0;
+    // Find the highest single-payout program
+    const topDollar = programs.filter(p => p.commission?.amount).sort((a, b) => (b.commission.amount || 0) - (a.commission.amount || 0))[0];
+    const topDollarDisplay = topDollar ? `$${topDollar.commission.amount.toLocaleString()}` : '—';
 
     return `
       <div class="view-header">
@@ -54,9 +59,9 @@ const UI = (() => {
           <div class="stat-card__detail">${programs.length ? Math.round(recCount / programs.length * 100) : 0}% of portfolio</div>
         </div>
         <div class="stat-card stagger-in">
-          <div class="stat-card__label">Avg Commission</div>
-          <div class="stat-card__value">${avgComm}%</div>
-          <div class="stat-card__detail">weighted average</div>
+          <div class="stat-card__label">Avg % Commission</div>
+          <div class="stat-card__value">${avgPctComm}%</div>
+          <div class="stat-card__detail">${pctPrograms.length} programs${topDollar ? ` · top payout ${topDollarDisplay}` : ''}</div>
         </div>
       </div>
 
@@ -440,6 +445,7 @@ const UI = (() => {
       <div class="modal__actions">
         ${p.url ? `<a href="${escAttr(p.url)}" target="_blank" class="btn btn--primary">Apply Now →</a>` : ''}
         ${p.website ? `<a href="${escAttr(p.website)}" target="_blank" class="btn btn--ghost">Visit Website</a>` : ''}
+        <button class="btn btn--ghost" id="modal-delete" data-program-id="${p.id}" style="color:var(--rose)">🗑 Delete</button>
         <button class="btn btn--ghost" id="modal-save" data-program-id="${p.id}" style="margin-left:auto">Save Changes</button>
       </div>
     `;
@@ -523,14 +529,14 @@ const UI = (() => {
         </div>
         ${found ? `
           <div class="modal__detail-grid" style="margin-top:12px">
-            ${details.commissionRate ? `<div class="modal__detail"><div class="modal__detail-label">Commission</div><div class="modal__detail-value" style="color:var(--emerald)">${escHtml(details.commissionRate)}</div></div>` : ''}
-            ${details.cookieDuration ? `<div class="modal__detail"><div class="modal__detail-label">Cookie</div><div class="modal__detail-value">${escHtml(details.cookieDuration)}</div></div>` : ''}
-            ${details.network ? `<div class="modal__detail"><div class="modal__detail-label">Network</div><div class="modal__detail-value">${escHtml(details.network)}</div></div>` : ''}
-            ${details.paymentTerms ? `<div class="modal__detail"><div class="modal__detail-label">Payment</div><div class="modal__detail-value">${escHtml(details.paymentTerms)}</div></div>` : ''}
+            ${details.commissionRates?.length ? `<div class="modal__detail"><div class="modal__detail-label">Commission</div><div class="modal__detail-value" style="color:var(--emerald)">${escHtml(details.commissionRates.join(', '))}</div></div>` : ''}
+            ${details.cookieDuration?.length ? `<div class="modal__detail"><div class="modal__detail-label">Cookie</div><div class="modal__detail-value">${escHtml(details.cookieDuration.join(', '))}</div></div>` : ''}
+            ${details.networks?.length ? `<div class="modal__detail"><div class="modal__detail-label">Network</div><div class="modal__detail-value">${escHtml(details.networks.join(', '))}</div></div>` : ''}
+            ${details.paymentTerms?.length ? `<div class="modal__detail"><div class="modal__detail-label">Payment</div><div class="modal__detail-value">${escHtml(details.paymentTerms.join(', '))}</div></div>` : ''}
           </div>
           <div style="margin-top:16px;display:flex;gap:10px">
-            <button class="btn btn--primary btn--sm" data-add-scanned='${JSON.stringify(result).replace(/'/g, "&#39;")}'>+ Add to Database</button>
-            ${details.signupUrl ? `<a href="${escAttr(details.signupUrl)}" target="_blank" class="btn btn--ghost btn--sm">Visit Page →</a>` : ''}
+            <button class="btn btn--primary btn--sm" data-add-scanned='${JSON.stringify({found: result.found, url: result.url, details: result.details, confidence: result.confidence}).replace(/'/g, "&#39;")}'>+ Add to Database</button>
+            ${details.signupUrls?.length ? `<a href="${escAttr(details.signupUrls[0])}" target="_blank" class="btn btn--ghost btn--sm">Visit Page →</a>` : ''}
           </div>
         ` : `
           <div style="color:var(--text-muted);font-size:0.88rem;margin-top:8px">No affiliate program page found at this URL.</div>

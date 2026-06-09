@@ -141,6 +141,25 @@ const App = (() => {
     // Keyboard
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') closeModal();
+
+      // Skip shortcuts when typing in inputs
+      const active = document.activeElement;
+      const isTyping = active && (active.tagName === 'INPUT' || active.tagName === 'TEXTAREA' || active.tagName === 'SELECT');
+      if (isTyping) return;
+
+      // Number keys 1-4 switch views
+      const viewMap = { '1': 'dashboard', '2': 'explorer', '3': 'discovery', '4': 'analytics' };
+      if (viewMap[e.key]) { navigate(viewMap[e.key]); return; }
+
+      // "/" focuses the search input in Explorer
+      if (e.key === '/') {
+        e.preventDefault();
+        if (currentView !== 'explorer') navigate('explorer');
+        requestAnimationFrame(() => {
+          const searchInput = document.getElementById('explorer-search');
+          if (searchInput) searchInput.focus();
+        });
+      }
     });
   }
 
@@ -267,6 +286,25 @@ const App = (() => {
         }
       });
     }
+
+    // Delete button in detail modal
+    const deleteBtn = document.getElementById('modal-delete');
+    if (deleteBtn) {
+      deleteBtn.addEventListener('click', async () => {
+        const id = deleteBtn.dataset.programId;
+        if (!confirm('Delete this program? This cannot be undone.')) return;
+        try {
+          await DataLayer.deleteProgram(id);
+          allPrograms = DataLayer.getPrograms();
+          updateNavBadge();
+          UI.showToast('Program deleted', 'success');
+          closeModal();
+          navigate(currentView);
+        } catch (err) {
+          UI.showToast('Failed to delete: ' + err.message, 'error');
+        }
+      });
+    }
   }
 
   function bindDiscoveryEvents() {
@@ -315,20 +353,20 @@ const App = (() => {
                 const newProgram = {
                   name: new URL(scanData.url || url).hostname.replace('www.', '') + ' Affiliate',
                   company: new URL(scanData.url || url).hostname.replace('www.', ''),
-                  url: scanData.details?.signupUrl || scanData.url || url,
+                  url: (scanData.details?.signupUrls || [])[0] || scanData.url || url,
                   website: url,
                   category: '',
-                  network: scanData.details?.network || 'Direct',
+                  network: (scanData.details?.networks || [])[0] || 'Direct',
                   commission: {
                     type: 'one-time',
-                    rate: scanData.details?.commissionRate || '',
+                    rate: (scanData.details?.commissionRates || [])[0] || '',
                     rateValue: 0,
                     recurringMonths: 0,
                     minimumPayout: '',
                     paymentFrequency: 'monthly'
                   },
                   cookie: {
-                    duration: parseInt(scanData.details?.cookieDuration) || 30,
+                    duration: parseInt((scanData.details?.cookieDuration || [])[0]) || 30,
                     unit: 'days',
                     type: 'last-click'
                   },
