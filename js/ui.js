@@ -301,6 +301,14 @@ const UI = (() => {
   }
 
   // ─── Detail Modal ────────────────────────────────────────
+  function recurringLabel(commission) {
+    const months = commission?.recurringMonths;
+    if (months === null) return 'Lifetime';
+    if (months) return `${months} months`;
+    if (commission?.type === 'revenue share') return 'Per qualifying transaction';
+    return 'One-time';
+  }
+
   function renderDetailModal(program) {
     if (!program) return '';
     const p = program;
@@ -346,7 +354,7 @@ const UI = (() => {
             </div>
             <div class="modal__detail">
               <div class="modal__detail-label">Recurring</div>
-              <div class="modal__detail-value">${p.commission?.recurringMonths === null ? 'Lifetime' : p.commission?.recurringMonths ? `${p.commission.recurringMonths} months` : 'One-time'}</div>
+              <div class="modal__detail-value">${escHtml(recurringLabel(p.commission))}</div>
             </div>
             <div class="modal__detail">
               <div class="modal__detail-label">Min. Payout</div>

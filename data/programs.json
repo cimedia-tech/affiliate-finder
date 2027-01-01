@@ -2418,5 +2418,32 @@
     "dateAdded": "2026-06-08",
     "lastUpdated": "2026-06-08",
     "source": "curated"
+  },
+  {
+    "id": "fb0a75a0-75ab-4630-8838-0787665ce8e8",
+    "name": "Bitpont Referral Program",
+    "company": "LiMiT",
+    "url": "https://www.bitpont.com/referrals/",
+    "website": "https://www.bitpont.com/",
+    "category": "Finance",
+    "subcategory": "Crypto trading",
+    "network": "Direct",
+    "commission": {
+      "type": "revenue share",
+      "rate": "20% of qualifying fees",
+      "rateValue": 20,
+      "amount": null,
+      "minimumPayout": "Any positive token balance",
+      "paymentFrequency": "On request, manually reviewed"
+    },
+    "cookie": null,
+    "metrics": null,
+    "qualitySignals": null,
+    "status": "discovered",
+    "tags": ["crypto", "solana", "wallet-referrals", "trading-fees"],
+    "notes": "Sign with a Solana wallet to create a link. The invited wallet must accept before trading. Its first accepted invitation determines attribution. The referrer earns 20% of each qualifying fee Bitpont receives, in the same token. Bridge credit requires a supported direct deBridge order from Solana and a verified matching fee receipt.",
+    "dateAdded": "2026-12-27",
+    "lastUpdated": "2026-12-27",
+    "source": "curated"
   }
 ]
